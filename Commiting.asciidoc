@@ -16,7 +16,19 @@ see http://www.codeblocq.com/2016/01/Untrack-files-already-added-to-git-reposito
 git rm -r --cached .
 ----
 
+abc
 
+[source, xml]
+----
+git add .
+----
 
+abc
 
+[source, xml]
+----
+git commit -m ".gitignore fix
+----
+
+abc
 
