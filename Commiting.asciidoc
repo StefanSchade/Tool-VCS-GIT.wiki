@@ -9,26 +9,33 @@
 
 == Untrack commited files based on .gitignore
 
-see http://www.codeblocq.com/2016/01/Untrack-files-already-added-to-git-repository-based-on-gitignore/[here]
+see http://www.codeblocq.com/2016/01/Untrack-files-already-added-to-git-repository-based-on-gitignore/[here] for further info
 
 [source, xml]
 ----
 git rm -r --cached .
 ----
 
-abc
+[options="header"]
+|====
+| rm | remove command
+| `-r` | recursive removal
+| `–cached` | only remove files from the index
+| `.` | indicates that all files will be untracked
+|====
 
 [source, xml]
 ----
 git add .
 ----
 
-abc
+Adds files again to the index, this time .gitignore is up to date
 
 [source, xml]
 ----
 git commit -m ".gitignore fix
 ----
 
-abc
+commit new repo
+
 
